@@ -1,0 +1,38 @@
+.diw{
+    background-image: url(diwali.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+   background-position: center;
+    height: 50vh;
+    width: 100%;
+    margin-top: o;
+    margin-bottom: 10px;
+}
+.diw-head{
+    color: gold;
+  font-size: 30px;
+  width:200px;
+  padding:50px;
+  
+}
+body{
+    background-color: rgb(162, 240, 240);
+}
+.air-img {
+    width: 120px;
+    height: 20vh;
+    object-fit: cover;
+    border-radius: 20%;
+}
+.air{
+    background-color: white;
+    padding: 10px;
+    width: 50vw;
+    border-radius: 20%;
+    text-align: center;
+    
+}
+.allu{
+     margin-right: 10px;
+     margin-bottom: 20px;
+}

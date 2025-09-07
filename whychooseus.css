@@ -1,0 +1,19 @@
+.space-pad{
+    padding: 3px;
+    
+
+}
+.img-service{
+    border-radius: 15px;
+    height: 30vh;
+    padding: 10px;
+   
+}
+.align-text{
+    text-align: center start;
+    padding: 5px;
+}
+.back-col{
+    background-color: grey;
+}
+

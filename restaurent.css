@@ -1,0 +1,67 @@
+.logimg{
+    height: 10vh;
+    border-radius: 50%;
+   
+}
+#nav1{
+    font-weight: bold;
+    font-size: 25px;
+     padding: 10px;
+     color: white;
+}
+#nav2{
+    font-weight: bold;
+    font-size: 25px;
+     padding: 10px;
+     color: white;
+}
+#nav3{
+    font-weight: bold;
+    font-size: 25px;
+     padding: 10px;
+     color: white;
+}
+#nav4{
+    font-weight: bold;
+    font-size: 25px;
+     padding: 10px;
+     color: white;
+}
+.conimg{
+    background-image: url(cook3.jpg);
+   background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: auto;
+    
+display: flex;
+object-fit: contain;}
+.allign-items{
+    text-align: center;
+     
+    color:black;
+}
+.text-size{
+    font-size: 70px;
+    color:black;
+}
+.button-1{
+    background-color: yellow;
+    color:black;
+    text-align: center;
+    font-weight: bold;
+    height: auto;
+    width: auto;
+    margin-right: 20px;
+    border-radius: 20px;
+}
+.button-2{
+    background-color: transparent;
+    color:black;
+    text-align: center;
+    font-weight: bold;
+    height: auto;
+    width: auto;
+    margin-right: 20px;
+    border-radius: 20px;
+}

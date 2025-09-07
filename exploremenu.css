@@ -1,0 +1,18 @@
+.imgsize{
+    height: 100%;
+    border-radius: 20px;
+    width: 100%;
+    padding: 10px;
+}
+.bag-color{
+    background-color: rgb(231, 229, 229);
+    padding: 5px;
+ 
+    
+    
+}
+.imgofsize{
+    height: 200px;
+    width: 100%;
+    border-radius: 10%;
+}

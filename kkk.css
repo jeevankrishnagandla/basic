@@ -1,0 +1,17 @@
+.box{
+    width:100px;
+    height:100px;
+    color:white
+}
+
+.box-blue{
+    background-color: blue;
+}
+
+.box-container{
+    width: 40vw;
+    height: 100vh;
+}
+.box-red{
+    background-color: red;
+}

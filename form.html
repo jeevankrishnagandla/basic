@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+   .jeevan{
+    text-align: center;
+    background-color: greenyellow;
+    border-color: ;
+
+   }
+   .manu{
+    width:250;
+    text-align: center;
+   margin-left: 25vh;
+   margin-right: 25vh;
+   }
+   button{
+    background-color: orange;
+    border-radius: 50px;
+    border: 0;
+   }
+   .kk{
+    align: center;
+   }
+   table{
+   
+    border-spacing: 4px;
+
+   }
+    </style>
+</head>
+<body>
+    <h1>HTML</h1>
+    <p>THE ALL HTML CONCEPTS </p>
+    <p><b>manu</b>
+    </p>
+    <p><i>manu</i></p>
+    <p><em>manu</em></p>
+    <hr/>
+    <form class="manu" >
+        <fieldset class="jeevan">
+            <legend class="leo" style="color: red;">personal details</legend>
+        
+        <label>Name:</label>
+        <input type="text"  class="name" ><br/><br>
+        <label>Password:</label>
+        <input type="password"><br><br>
+        <label>E-mail id:</label>
+        <input type="email"><br><br>
+        <label name="gender">gender:
+        <input type=radio name="gender"> Male  </label>
+        <input type=radio  name="gender"> female <br><br>
+        
+        <label name="contact">cantact:
+            <input type="tel" maxlength="10" pattern="[0-9]{10}">
+        </label><br><br>
+        <p style="color: red;">Educational qualification</p>
+        <label name="degree">Degree:
+            <select>
+                <option selected>--select grop--</option>
+                <option>medical</option>
+                <option>ba</option>
+                <option>bcom</option>
+            </select>
+
+        </label><br><br>
+        <label name="engineering"> Engineering:
+            <select>
+                <option selected>--select grop--</option>
+                <option>cse</option>
+                <option>ece</option>
+                <option>civil</option>
+            </select>
+
+        </label><br><br>
+        <label name="hobbies">
+            <input type="checkbox" value="playing chess" name="hobbies">Playing chess
+            <input type="checkbox" value="reading books" name="hobbies">reading books</label> <br><br>
+
+        <p style="color: red;">Address</p>
+<textarea rows="5" cols="20"></textarea> <br><br>
+<label name="resume">Attch Resume:
+    <input type="file">
+</label><br><br>
+<button type="submit" >submit ➡️</button>
+            
+
+        
+        </fieldset>
+    </form>
+    
+<table border="1" style="background-color: #00CFFF;" ><form>
+    <tr style="background-color: yellow;">
+        <th colspan="2" ><p style="color: red;;">user form</p></th>
+        
+    </tr>
+    <tr>
+        <td><label name="text">Enter name</label></td>
+        <td><input type="text" style="width: 100vh; background-color:greenyellow;"></td>
+    </tr>
+    <tr>
+        <td><label name="password">enter password</label></td>
+        <td><input type="password" style="width: 100vh; background-color:greenyellow;"></td>
+    </tr>
+    <tr>
+        <td><label name="adress">Enter-address</label></td>
+        <td><textarea rows="1" cols="20" style="width: 100vh; background-color:greenyellow;"></textarea></td>
+    </tr>
+    <tr>
+        <td ><label name="game">Select-game</label></td>
+        <td><input type="radio" name="game" value="hockey">Hockey <br>
+        <input type="radio" name="game" value="football">Football<br>
+    <input type="radio" name="game" value="batmitton">Badmitton<br></td>
+    </tr>
+    <tr>
+        <td><label name="gender">Gender</label></td>
+        <td><input type="radio" value="male">Male <input type="radio" value="female">female</td>
+    </tr>
+    <tr>
+        <td><label name="age">Select ur age</label></td>
+        <td><select style="width: 100vh; background-color: greenyellow">
+            <option selected>select</option>
+            <option>10</option>
+            <option>11</option>
+            <option>12</option>
+            <option>13</option>
+        </select></td>
+    </tr>
+    <tr>
+        <td colspan="2" style="text-align: center;"><input type="file" style=" background-color: greenyellow"></td>
+    </tr>
+    <tr><td colspan="2" style="align: ceneter;"><button style="width: 30vh; margin-left: 10px;">clickme</button><button style="width: 30vh; margin-left: 10px;">clickme</button><button style="width: 30vh; margin-left: 10px; text-align: center; align-items: center; margin-left: 5px;";>clickme</button></td>
+    </tr>
+    
+    </form>
+</table>
+
+</body>
+</html>

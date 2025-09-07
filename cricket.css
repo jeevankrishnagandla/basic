@@ -1,0 +1,41 @@
+.rahhead{
+    background-color: #fb4e71;
+    background-size: cover;
+      display: flex;
+    
+}
+.imgrha{
+    background-color: white;
+    margin: 20px;
+    width: 25vw;
+    height: 25vh;
+  
+
+}
+.grook{
+    margin-top: 10px;
+}
+.secrah{
+    background-color: white;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    
+}
+.imgjk{
+    border-radius: 20px;
+    height: 30vh;
+}
+.jhk{
+    margin: 10px;
+}
+.wer{
+
+    width: 15vw;
+}
+.img3{
+    width: 20vw;
+    border-radius: 20px;
+}
+.lastmm{
+    justify-content: center;
+}

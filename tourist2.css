@@ -1,0 +1,39 @@
+body{
+    background-image: url(taj.jpg);
+  
+background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 20px;
+
+    
+    
+    display: flex;
+    
+
+}
+.first{
+    background-color:silver;
+    border-radius: 8px;
+    padding: 16px;
+    opacity: 0.9;
+    margin-bottom: 50px; /* Add this line for spacing */
+}
+.heading{
+    color:tomato;
+   
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 22px;}
+
+.object{
+height: 25vh;
+width:25vw;
+}
+.manu{
+    background-color:silver;
+    border-radius: 8px;
+    padding: 16px;
+    opacity: 0.9;
+     margin-bottom: 50px;
+}

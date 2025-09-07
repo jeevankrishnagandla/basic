@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+.jeevan{
+    background-image: url(beach.jpeg );
+background-size: cover;
+background-repeat: n0-repeat;
+}
+.bg{
+
+height: 100vh;
+background-size: cover;
+}
+.box{
+    text-align: center;
+    background-color:rgb(230, 200, 7);
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius:50px ;
+    border-bottom-right-radius:50px;
+    margin-bottom: 10px;
+}
+.bun{
+    background-color:blanchedalmond;
+    text-align: center ;
+    align-items: center;
+    border-radius: 50px;
+    margin: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+   
+}
+h1{
+    color:black;
+    font-style: italic;
+    text-decoration:dotted underline;
+    font-family:monoton;
+    font-size: 40px;
+}
+.paragraph{
+    color:black;
+    font-style: italic;
+}
+button{
+    height: 30px;
+    width: 200px;
+    background-color:#3287a8;
+    color: white;
+    border-radius: 50px;
+    border-width: 0px;
+}
+.love{
+    background-image: url(ifil.jpg);
+  
+background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 20px;
+
+    
+    
+    display: flex;
+    
+
+}
+.first{
+    background-color:silver;
+    border-radius: 8px;
+    padding: 16px;
+    opacity: 0.9;
+    margin-bottom: 50px; /* Add this line for spacing */
+}
+.heading{
+    color:tomato;
+   
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 22px;}
+
+.object{
+height: 25vh;
+width:25vw;
+}
+.manu{
+    background-color:silver;
+    border-radius: 8px;
+    padding: 16px;
+    opacity: 0.9;
+     margin-bottom: 50px;
+}
